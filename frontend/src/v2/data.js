@@ -37,7 +37,7 @@ export const PROFILE_FALLBACK = "https://ik.imagekit.io/h7wep5nji/Photos/profile
 export const COVER_IMG = "/v2-cover.webp";
 // Optional avatar picture for the profile flip; empty uses the drawn SVG avatar (Avatar.jsx).
 export const AVATAR_IMG = "";
-export const SITE_HOST = "mohankumardalei.apex-ui.in";
+export const SITE_HOST = "mohankumardalei.site";
 export const REPO = "https://github.com/Mohan-Kumar-Dalei/portfolio";
 
 export const ROLES = ["MERN Stack Developer", "Technical Analyst", "Agentic AI Builder"];
